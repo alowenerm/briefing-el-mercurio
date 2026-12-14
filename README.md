@@ -3,6 +3,6 @@
 Briefing diario de [El Mercurio](https://digital.elmercurio.com) + DF en HTML expandible (COS acordeón).
 
 - Cada día: carpeta `YYYY-MM-DD/index.html`
-- Último publicado: [2026-12-13](./2026-12-13/index.html) · [latest](./latest.html)
+- Último publicado: [2026-12-14](./2026-12-14/index.html) · [latest](./latest.html)
 
 Generado automáticamente (Grok Bot / COS).
